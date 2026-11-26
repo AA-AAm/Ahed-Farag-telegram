@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل مباشر عبر تليجرام | فرصة عمل مرنة من المنزل</title>
+    <!-- تحميل مكتبة Tailwind CSS للتصميم المتجاوب والعصري -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- خطوط عربية عصرية (Cairo و Tajawal) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- إعدادات Tailwind CSS المخصصة -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#080C14',
+                            900: '#0D1422',
+                            800: '#152036',
+                        },
+                        tg: {
+                            light: '#38BDF8',
+                            primary: '#2AABEE',
+                            deep: '#229ED9',
+                            dark: '#1A7FB0',
+                        }
+                    },
+                    animation: {
+                        'cta-glow': 'ctaGlow 2.4s infinite ease-in-out',
+                        'shimmer': 'shimmerSweep 3s infinite',
+                        'float-slow': 'floatSlow 4.5s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        ctaGlow: {
+                            '0%, 100%': {
+                                transform: 'scale(1)',
+                                boxShadow: '0 14px 36px -4px rgba(42, 171, 238, 0.55), 0 0 0 0 rgba(56, 189, 248, 0.5)'
+                            },
+                            '50%': {
+                                transform: 'scale(1.02)',
+                                boxShadow: '0 20px 46px -4px rgba(42, 171, 238, 0.8), 0 0 0 11px rgba(56, 189, 248, 0)'
+                            },
+                        },
+                        shimmerSweep: {
+                            '0%': { transform: 'translateX(150%) skewX(-25deg)' },
+                            '100%': { transform: 'translateX(-250%) skewX(-25deg)' },
+                        },
+                        floatSlow: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-6px)' },
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* تنسيقات أساسية للصفحة */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #080C14;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        /* تأثير البطاقة الزجاجية (Obsidian Glassmorphism) */
+        .glass-contact-card {
+            background: linear-gradient(160deg, rgba(21, 32, 54, 0.88) 0%, rgba(13, 20, 34, 0.97) 100%);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(42, 171, 238, 0.28);
+            box-shadow: 0 28px 65px -15px rgba(0, 0, 0, 0.9), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease;
+        }
+
+        .glass-contact-card:hover {
+            border-color: rgba(42, 171, 238, 0.55);
+        }
+
+        /* شبكة خلفية هندسية ناعمة */
+        .subtle-grid {
+            background-image: radial-gradient(rgba(42, 171, 238, 0.09) 1px, transparent 1px);
+            background-size: 26px 26px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between relative selection:bg-tg-primary selection:text-obsidian-950">
+
+    <!-- إضاءة محيطية ناعمة بألوان تليجرام السماوية والزمردية -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden subtle-grid">
+        <div class="absolute -top-36 left-1/2 -translate-x-1/2 w-[520px] h-[360px] bg-tg-primary/15 rounded-full blur-[130px]"></div>
+        <div class="absolute -bottom-36 left-1/2 -translate-x-1/2 w-[480px] h-[320px] bg-emerald-500/12 rounded-full blur-[130px]"></div>
+    </div>
+
+    <!-- المحتوى الرئيسي المتمركز في شاشة واحدة جاهزة للتحويل الفوري -->
+    <main class="relative z-10 flex-grow flex items-center justify-center px-4 py-4 sm:py-6">
+        <div class="w-full max-w-md mx-auto">
+
+            <!-- بطاقة التواصل المباشر -->
+            <div id="contact-card" class="glass-contact-card rounded-[2.25rem] p-5 sm:p-7 text-center relative overflow-hidden">
+
+                <!-- شريط إضاءة علوي رفيع -->
+                <div class="absolute top-0 inset-x-14 h-[2px] bg-gradient-to-r from-transparent via-tg-primary to-transparent opacity-80"></div>
+
+                <!-- 1. شريط الاستعجال والحالة المباشرة -->
+                <div class="flex flex-col items-center gap-1.5 mb-4">
+                    <div class="inline-flex items-center justify-center gap-2 bg-emerald-500/10 border border-emerald-500/30 rounded-full px-3.5 py-1">
+                        <span class="relative flex h-2 w-2 shrink-0">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        <span class="text-[11px] sm:text-xs font-extrabold text-emerald-300">باب الانضمام متاح الآن • أماكن محدودة اليوم</span>
+                    </div>
+                    <span id="spots-counter" class="text-[11px] font-bold text-amber-300/95 bg-amber-500/10 border border-amber-500/25 px-3 py-0.5 rounded-full">
+                        🔥 متبقي 5 أماكن فقط لدفعة اليوم
+                    </span>
+                </div>
+
+                <!-- 2. أيقونة / أفاتار تليجرام بتوهج عائم -->
+                <div class="relative w-20 h-20 sm:w-24 sm:h-24 mx-auto mb-3.5 animate-float-slow">
+                    <!-- هالة توهج خلفية -->
+                    <div class="absolute -inset-2 rounded-full bg-gradient-to-tr from-tg-deep via-tg-primary to-emerald-400 opacity-40 blur-md"></div>
+
+                    <!-- الدائرة الرئيسية لأيقونة تليجرام -->
+                    <div class="relative w-full h-full rounded-full bg-gradient-to-tr from-tg-dark via-tg-deep to-tg-primary p-[2px] shadow-2xl">
+                        <div class="w-full h-full rounded-full bg-obsidian-900/90 flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-b from-tg-primary/20 to-transparent"></div>
+                            <!-- أيقونة الطائرة الورقية لتليجرام -->
+                            <svg class="w-10 h-10 sm:w-12 sm:h-12 text-tg-primary relative z-10 drop-shadow-[0_4px_14px_rgba(42,171,238,0.6)] -translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- شارة التوثيق الرسمية -->
+                    <span class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-obsidian-950 border-2 border-emerald-400 text-emerald-400 flex items-center justify-center shadow-lg" title="حساب موثق">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
+                        </svg>
+                    </span>
+                </div>
+
+                <!-- 3. العنوان الرئيسي والوصف المختصر -->
+                <h1 class="text-xl sm:text-2xl font-black text-white tracking-tight leading-snug">
+                    فرصة عمل مرنة من المنزل بالكامل 🏠
+                </h1>
+                <p class="text-xs sm:text-sm text-slate-300 font-tajawal leading-relaxed mt-1.5 mb-4 px-1">
+                    ابدأ بخطوات بسيطة وواضحة من موبايلك في أي وقت يناسبك — تواصل معي الآن لمعرفة كافة التفاصيل والبدء فوراً.
+                </p>
+
+                <!-- 4. زر التواصل الأساسي فوق الطية مباشرة -->
+                <a id="primary-tg-btn" href="https://t.me/m/Q9oQJH_DNDRk" target="_blank" rel="noopener noreferrer"
+                   class="group relative overflow-hidden w-full py-3.5 px-5 rounded-2xl bg-gradient-to-l from-tg-dark via-tg-deep to-tg-primary border-2 border-sky-200/50 text-white animate-cta-glow hover:brightness-110 active:scale-[0.98] transition-all duration-200 flex flex-col items-center justify-center mb-4">
+
+                    <!-- تأثير اللمعة الضوئية المتحركة -->
+                    <span class="absolute inset-0 w-1/2 h-full bg-white/35 blur-md animate-shimmer pointer-events-none"></span>
+
+                    <div class="flex items-center justify-center gap-2.5 relative z-10 w-full">
+                        <!-- أيقونة تليجرام داخل الزر -->
+                        <span class="w-9 h-9 rounded-full bg-white text-tg-deep flex items-center justify-center shrink-0 shadow-md group-hover:scale-110 transition-transform">
+                            <svg class="w-5 h-5 -translate-x-[1px]" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </span>
+                        <span id="cta-btn-label" class="font-black text-base sm:text-lg tracking-wide drop-shadow-sm">
+                            تواصل معي الآن على تليجرام
+                        </span>
+                        <!-- سهم توجيهي -->
+                        <svg class="w-5 h-5 text-white shrink-0 transition-transform duration-300 group-hover:-translate-x-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                        </svg>
+                    </div>
+                    <span class="relative z-10 text-[11px] font-bold text-white/95 bg-obsidian-950/30 px-3 py-0.5 rounded-full mt-1">
+                        اضغط لبدء المحادثة واستلام التفاصيل فوراً
+                    </span>
+                </a>
+
+                <!-- 5. ثلاث مميزات سريعة داخل البطاقة -->
+                <div class="grid grid-cols-3 gap-2 mb-4 text-center">
+                    <div class="bg-obsidian-950/75 border border-white/10 rounded-2xl p-2.5 flex flex-col items-center justify-center">
+                        <span class="text-base mb-1">🏠</span>
+                        <span class="text-[11px] sm:text-xs font-black text-white leading-tight">عمل من المنزل 100%</span>
+                        <span class="text-[10px] text-slate-400 font-tajawal mt-0.5 leading-tight">بدون مواصلات أو مواعيد مقيدة</span>
+                    </div>
+
+                    <div class="bg-obsidian-950/75 border border-white/10 rounded-2xl p-2.5 flex flex-col items-center justify-center">
+                        <span class="text-base mb-1">✨</span>
+                        <span class="text-[11px] sm:text-xs font-black text-white leading-tight">خطوات بسيطة وواضحة</span>
+                        <span class="text-[10px] text-slate-400 font-tajawal mt-0.5 leading-tight">شرح كامل للمبتدئين خطوة بخطوة</span>
+                    </div>
+
+                    <div class="bg-obsidian-950/75 border border-white/10 rounded-2xl p-2.5 flex flex-col items-center justify-center">
+                        <span class="text-base mb-1">⚡</span>
+                        <span class="text-[11px] sm:text-xs font-black text-white leading-tight">رد فوري ومتابعة</span>
+                        <span class="text-[10px] text-slate-400 font-tajawal mt-0.5 leading-tight">تواصل مباشر لمعرفة النظام والبدء اليوم</span>
+                    </div>
+                </div>
+
+                <!-- 6. رابط ثانوي نظيف لنسخ رابط الشات -->
+                <button type="button" id="copy-link-btn"
+                        class="w-full py-2.5 px-4 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 text-slate-300 hover:text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-[0.99] transition-all">
+                    <svg id="copy-icon" class="w-3.5 h-3.5 text-tg-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                    <svg id="check-icon" class="w-3.5 h-3.5 text-emerald-400 shrink-0 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span id="copy-btn-text">نسخ رابط الشات</span>
+                </button>
+
+                <!-- 7. شريط الثقة والأمان -->
+                <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-center gap-4 text-[11px] font-bold text-slate-400">
+                    <span class="flex items-center gap-1">
+                        <span class="text-emerald-400">✓</span> تواصل مباشر
+                    </span>
+                    <span class="flex items-center gap-1">
+                        <span class="text-emerald-400">✓</span> بدون وسطاء
+                    </span>
+                    <span class="flex items-center gap-1">
+                        <span class="text-emerald-400">✓</span> خصوصية تامة
+                    </span>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- إشعار منبثق ناعم للنسخ والنشاط المباشر -->
+    <div id="feedback-toast" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-30 pointer-events-none opacity-0 translate-y-4 transition-all duration-300 ease-out w-max max-w-[92vw]">
+        <div class="flex items-center gap-2.5 bg-obsidian-900/95 backdrop-blur-md border border-emerald-400/40 px-4 py-2 rounded-full shadow-2xl">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+            <p id="feedback-toast-text" class="text-xs font-bold text-white">انضم الآن: أحمد من القاهرة بدأ المحادثة منذ لحظة</p>
+        </div>
+    </div>
+
+    <!-- تذييل بسيط -->
+    <footer class="relative z-10 py-2.5 text-center">
+        <p class="text-[11px] text-slate-500 font-tajawal">
+            تواصل آمن ومباشر عبر منصة Telegram
+        </p>
+    </footer>
+
+    <!-- المنطق البرمجي للتفاعل ونسخ الرسائل وإشعارات النشاط المباشر -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const CHAT_URL = 'https://t.me/m/Q9oQJH_DNDRk';
+            const card = document.getElementById('contact-card');
+            const copyBtn = document.getElementById('copy-link-btn');
+            const copyBtnText = document.getElementById('copy-btn-text');
+            const copyIcon = document.getElementById('copy-icon');
+            const checkIcon = document.getElementById('check-icon');
+            const toast = document.getElementById('feedback-toast');
+            const toastText = document.getElementById('feedback-toast-text');
+            const spotsCounter = document.getElementById('spots-counter');
+
+            let toastTimeout = null;
+
+            // دالة نسخ النصوص للحافظة (متوافقة مع الجوال وجميع المتصفحات)
+            function copyToClipboard(text) {
+                try {
+                    const tempInput = document.createElement('textarea');
+                    tempInput.value = text;
+                    tempInput.style.position = 'fixed';
+                    tempInput.style.opacity = '0';
+                    document.body.appendChild(tempInput);
+                    tempInput.focus();
+                    tempInput.select();
+                    tempInput.setSelectionRange(0, 99999);
+                    const success = document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+                    return success;
+                } catch (err) {
+                    return false;
+                }
+            }
+
+            // دالة إظهار الإشعار المنبثق
+            function showToast(message) {
+                if (!toast || !toastText) return;
+                toastText.textContent = message;
+                toast.classList.remove('opacity-0', 'translate-y-4');
+                toast.classList.add('opacity-100', 'translate-y-0');
+
+                clearTimeout(toastTimeout);
+                toastTimeout = setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-4');
+                }, 3200);
+            }
+
+            // 1. وظيفة نسخ رابط الشات الثانوي
+            if (copyBtn) {
+                copyBtn.addEventListener('click', () => {
+                    const copied = copyToClipboard(CHAT_URL);
+                    if (copied) {
+                        copyIcon.classList.add('hidden');
+                        checkIcon.classList.remove('hidden');
+                        copyBtnText.textContent = 'تم نسخ رابط الشات!';
+                        copyBtnText.classList.add('text-emerald-400');
+
+                        showToast('تم نسخ رابط الشات بنجاح!');
+
+                        setTimeout(() => {
+                            copyIcon.classList.remove('hidden');
+                            checkIcon.classList.add('hidden');
+                            copyBtnText.textContent = 'نسخ رابط الشات';
+                            copyBtnText.classList.remove('text-emerald-400');
+                        }, 2500);
+                    } else {
+                        showToast('اضغط على الزر الأزرق لفتح الشات مباشرة');
+                    }
+                });
+            }
+
+            // 2. تحديث طفيف لعداد الأماكن المتبقية لتعزيز الاستعجال
+            setTimeout(() => {
+                if (spotsCounter) {
+                    spotsCounter.textContent = '🔥 متبقي 3 أماكن فقط لدفعة اليوم';
+                }
+            }, 8500);
+
+            // 3. إشعارات نشاط مباشر دورية في أسفل الشاشة
+            const liveActivities = [
+                'انضم الآن: أحمد من القاهرة بدأ المحادثة منذ لحظة',
+                'انضمت الآن: سارة من الإسكندرية طلبت التفاصيل منذ لحظة',
+                'انضم الآن: محمود من الجيزة بدأ المحادثة منذ لحظة',
+                'انضمت الآن: ندى من المنصورة بدأت الخطوات منذ لحظة',
+                'انضم الآن: كريم من طنطا تواصل عبر تليجرام الآن'
+            ];
+            let activityIdx = 0;
+
+            setTimeout(() => {
+                showToast(liveActivities[activityIdx]);
+                activityIdx++;
+                setInterval(() => {
+                    showToast(liveActivities[activityIdx % liveActivities.length]);
+                    activityIdx++;
+                }, 7500);
+            }, 2500);
+
+            // 4. تأثير إمالة ثلاثي الأبعاد خفيف عند تحريك الماوس على الشاشات الكبيرة
+            if (card) {
+                card.addEventListener('mousemove', (e) => {
+                    if (window.innerWidth < 768) return;
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const rotateX = (((y - rect.height / 2) / (rect.height / 2)) * -3).toFixed(2);
+                    const rotateY = (((x - rect.width / 2) / (rect.width / 2)) * 3).toFixed(2);
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                });
+
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg)';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
